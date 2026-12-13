@@ -1,0 +1,8 @@
+/build*/
+/out/
+/.vs/
+*.vcxproj.user
+orders.txt
+orders.txt.tmp
+orders.txt.lock
+.cafe-orders-*/
